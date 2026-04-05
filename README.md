@@ -1,3 +1,25 @@
+# Memory Game (Dark Mode)
+
+Simple browser memory card game implemented as a single HTML file.
+
+## What I changed
+- Added a dark mode toggle that persists the choice in `localStorage`.
+- Modal, controls, and buttons now follow theme variables.
+- Improved accessibility for keyboard play (Enter / Space to flip cards).
+
+## How to run
+Open `memory-game.html` in a browser (double-click or serve with a static server).
+
+## Files
+- `memory-game.html` — single-file app: HTML, CSS, JS.
+- `.gitignore` — common ignores.
+
+## Notes
+- Scores are saved to `localStorage` under the `memoryGameScores` key.
+- Theme is saved under `memoryGameTheme`.
+
+---
+Updated and pushed to remote by automated edit.
 # Memory Game
 
 A responsive and accessible Memory (Concentration) card game built with HTML, CSS, and JavaScript.
